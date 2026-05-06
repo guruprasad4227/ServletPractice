@@ -1,0 +1,11 @@
+# Maven
+.settings/
+bin/
+target/
+.classpath
+.factorypath
+.project
+
+# Virtual machine crash logs
+hs_err_pid*
+
